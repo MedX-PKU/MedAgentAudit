@@ -1,0 +1,47 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Frontend / Node artifacts
+node_modules/
+.vite/
+
+# Local secrets & OS artifacts
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+
+# Large data, logs & model checkpoints
+data/raw/**
+!data/raw/README.md
+data/processed/**
+!data/processed/.gitkeep
+results/raw/**
+logs/
+checkpoints/
+wandb/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.h5
+*.parquet
+*.pkl
+*.npz
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
